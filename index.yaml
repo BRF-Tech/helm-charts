@@ -651,6 +651,25 @@ entries:
     version: 0.2.52
   runr:
   - apiVersion: v2
+    appVersion: 0.7.14
+    created: "2026-12-02T00:18:35.778921647Z"
+    description: RunR — serverless application platform on Kubernetes / Knative (functions,
+      multi-file projects and containers with scale-to-zero)
+    digest: 7a81a0efa47b1c28c10a7b5e4378244f7a8ed94fe1e57f8615c4f01620753d51
+    home: https://runr.sh
+    keywords:
+    - serverless
+    - knative
+    - faas
+    kubeVersion: '>=1.23.0-0'
+    name: runr
+    sources:
+    - https://github.com/brf-tech/runr
+    type: application
+    urls:
+    - https://helm.brf.sh/runr-0.7.14.tgz
+    version: 0.7.14
+  - apiVersion: v2
     appVersion: 0.7.13
     created: "2026-11-30T21:17:28.716269362Z"
     description: RunR — serverless application platform on Kubernetes / Knative (functions,
@@ -1257,4 +1276,4 @@ entries:
     urls:
     - https://helm.brf.sh/runr-0.5.7.tgz
     version: 0.5.7
-generated: "2026-11-30T21:17:28.711687298Z"
+generated: "2026-12-02T00:18:35.775612172Z"
