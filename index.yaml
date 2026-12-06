@@ -2,6 +2,30 @@ apiVersion: v1
 entries:
   filex:
   - apiVersion: v2
+    appVersion: v0.64.1
+    created: "2026-12-06T14:32:43.255661563Z"
+    description: Self-hosted file manager - Go backend + Vue/React/Web Component frontend,
+      pluggable storage/auth/DB drivers, sandboxed apps, language packs, end-to-end
+      encrypted folders, reachable over HTTP, S3, SFTP, FTPS, NFS and WebDAV.
+    digest: 491588d411768cbe17a014704679c058d996cd6d6e1b659e2a8d28668202bcbf
+    home: https://github.com/BRF-Tech/filex
+    keywords:
+    - file-manager
+    - self-hosted
+    - s3
+    - webdav
+    - sftp
+    - onlyoffice
+    maintainers:
+    - name: BRF-Tech
+    name: filex
+    sources:
+    - https://github.com/BRF-Tech/filex
+    type: application
+    urls:
+    - https://helm.brf.sh/filex-0.2.81.tgz
+    version: 0.2.81
+  - apiVersion: v2
     appVersion: v0.64.0
     created: "2026-12-04T21:41:24.106106049Z"
     description: Self-hosted file manager - Go backend + Vue/React/Web Component frontend,
@@ -1343,4 +1367,4 @@ entries:
     urls:
     - https://helm.brf.sh/runr-0.5.7.tgz
     version: 0.5.7
-generated: "2026-12-05T19:18:59.581620826Z"
+generated: "2026-12-06T14:32:43.254202562Z"
